@@ -1,0 +1,12 @@
+USE Lab04;
+GO
+
+CREATE TABLE Customers
+(
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Name NVARCHAR(100),
+    Email NVARCHAR(100)
+);
+GO
+
+SELECT * FROM Customers
